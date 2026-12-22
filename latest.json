@@ -1,11 +1,11 @@
 {
-  "version": "0.8.0",
-  "notes": "New in 0.8.0: four more widgets, all switched off until you turn them on in Settings, under Widgets.\n- Seven Worlds: the week's weather, each day a small planet.\n- Orbit Planner: reminders that drift towards the middle as their time comes, with a Windows notification. You can save them to a file and load them again.\n- Gravity Timer: a focus timer that falls into a black hole.\n- Clocks: the time in up to six cities.\n\nSince 0.2.1:\n- 0.7.0: Disk Nebula (what fills your drives: click the PC) and the SWARM button (a read-only check of your PC).\n- 0.6.0: your own colours from four picks, and per node: hide, colour, size, name.\n- 0.5.0: put widgets anywhere (\"Arrange widgets\" in the tray or in Settings). Ultrawide screens use more of their width.\n- 0.4.0: switch widgets off, and make the text bigger or smaller, for everything or for one widget.\n- 0.3.0: change what the mouse buttons do and every shortcut. The left button belongs to Windows again, except on nodes and widget buttons.\n- 0.2.2: the right-click menu closes with one click.",
-  "pub_date": "2026-12-22T14:13:53.738Z",
+  "version": "0.9.0",
+  "notes": "New in 0.9.0:\n- Double-click Steam or the PC on the desktop: it takes the middle, with your games or your biggest programs around it. Click the middle to go back.\n- Settings has a \"What's new\" list, so you can read this again later.\n- Alarms are now plainly red in every colour theme.\n\nSince 0.2.1:\n- 0.8.0: four more widgets, switched off until you turn them on in Settings: Seven Worlds (the week's weather), Orbit Planner (reminders), Gravity Timer and Clocks.\n- 0.7.0: Disk Nebula (what fills your drives: click the PC) and the SWARM button (a read-only check of your PC).\n- 0.6.0: your own colours, and per node: hide, colour, size, name.\n- 0.5.0: put widgets anywhere (\"Arrange widgets\"). Ultrawide screens use more of their width.\n- 0.4.0: switch widgets off, and make the text bigger or smaller.\n- 0.3.0: change what the mouse buttons do and every shortcut.\n- 0.2.2: the right-click menu closes with one click.",
+  "pub_date": "2026-12-22T16:01:47.191Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdUJldDJWNG1VQ0ZHMFZkU1JyZlNZSk1Fc0ZYVDlTSHM5Tnp0U1dDVldPbjVXWlNMY1dINjN4VHNiT2s3RVRSQUpMNGtGS3A1cm45ZXAzYjdCaFBScVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ4NTc2CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC44LjAKcisrV3ZIazFPZDNjLzc4MUc2aWFLNjlTSWU1bnFiYUp1UG42aDN2cGxQaEZWdVVjMUtRUkVyOFRYZEV2Y1J3WWYzWHF1bDlzc3YvQjdKQURiSzErQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.8.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdUkxVHMvcjdmVWFPOWgwM2VKbi9OZUIxNEF5Y29LUjg4RXk0UkhSdmJpd1NyV2RacjlpU1R5MTA1UEN2US92NWtEd3ZSU2hFMTZIbmQ3RUNDNzFEeVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1MjgwCWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC45LjAKOGtxZU5HSmJTdVVWTEw1TzlIYiswaG53bXFoWlVnZFRVNCtPSzVTY3ovSy8yQW5WTE1DL3E2VFBKZDFFYytCUVFsb0NtV2pwWU01d1pmUEJBZTJFQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.9.0-setup.exe"
     }
   }
 }
