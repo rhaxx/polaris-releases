@@ -1,0 +1,11 @@
+{
+  "version": "0.2.1",
+  "notes": "This update only proves that updating works. If you are reading this in Settings, press Update now: Polaris OS closes, updates and opens again by itself.",
+  "pub_date": "2026-12-22T05:38:06.561Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdVA5OThnNDNRTDQyczEyODlYdWFzM29JRHVVVFRmQUxBV1hCOFNHT1RacnRDVlhnOVRHaU1zVU1SZTBTYkFIRnI4YUgydE1YdlpMQ3QwcnJ1bkZ4eHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE3Nzk0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4yLjEKamJ6V2kxSHRnUG1odFhaTUE5RlZTaEM2dEdUNStwbHd3czRudVNqSFR5Q2Z1TGFtY3p0SkVYMk1YMU53bUdxMTI5aUxjSmF2R0x5V1BCdkd4RjZBQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.2.1-setup.exe"
+    }
+  }
+}
