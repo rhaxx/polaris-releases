@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "New in 0.9.0:\n- Double-click Steam or the PC on the desktop: it takes the middle, with your games or your biggest programs around it. Click the middle to go back.\n- Settings has a \"What's new\" list, so you can read this again later.\n- Alarms are now plainly red in every colour theme.\n\nSince 0.2.1:\n- 0.8.0: four more widgets, switched off until you turn them on in Settings: Seven Worlds (the week's weather), Orbit Planner (reminders), Gravity Timer and Clocks.\n- 0.7.0: Disk Nebula (what fills your drives: click the PC) and the SWARM button (a read-only check of your PC).\n- 0.6.0: your own colours, and per node: hide, colour, size, name.\n- 0.5.0: put widgets anywhere (\"Arrange widgets\"). Ultrawide screens use more of their width.\n- 0.4.0: switch widgets off, and make the text bigger or smaller.\n- 0.3.0: change what the mouse buttons do and every shortcut.\n- 0.2.2: the right-click menu closes with one click.",
-  "pub_date": "2026-12-22T16:01:47.191Z",
+  "version": "0.12.0",
+  "notes": "New in 0.12.0:\n- Widgets no longer overlap: drop one anywhere and the others make room. They also step aside for a node's panel.\n- Arranging widgets: each one has a bar to drag, lock, resize, put back or hide it.\n- Clocks: search any city, time zone or offset.\n- Seven Worlds reacts to the mouse, and see-through widgets turn solid under it.\n\nFrom 0.10.0 (never sent out by itself):\n- Rest mode: after five minutes without mouse or keyboard it draws at half speed. On by default; Settings turns it off.\n- Night mode: dimmer and warmer between two hours you choose. Off until you turn it on.\n- Disk map: it lists what grew, and now keeps up to 8 earlier maps of your folder names on this PC. Deleting the map deletes them all.\n- If the picture breaks (a graphics hiccup), it comes back by itself.\n- Fixes: fullscreen detection, laptop graphics cards, the weather clock, settings files.\n\nOlder changes: Settings, \"What's new\".",
+  "pub_date": "2026-12-23T04:50:11.555Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdUkxVHMvcjdmVWFPOWgwM2VKbi9OZUIxNEF5Y29LUjg4RXk0UkhSdmJpd1NyV2RacjlpU1R5MTA1UEN2US92NWtEd3ZSU2hFMTZIbmQ3RUNDNzFEeVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1MjgwCWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC45LjAKOGtxZU5HSmJTdVVWTEw1TzlIYiswaG53bXFoWlVnZFRVNCtPSzVTY3ovSy8yQW5WTE1DL3E2VFBKZDFFYytCUVFsb0NtV2pwWU01d1pmUEJBZTJFQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.9.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdUpKSTJRazJNR0JHSkpVbXVuSXJRM1dTR0trY3hhT25IakFyL21qV1RqV0pPU1FZWWcwVlZ1LzlWeTNxNGFtUVU2UGhrTVI0dVd6OU5oblBJNHhWbUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAxMzk0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCjZyWWtBdHFRT2phelJmYkkrQ2ZpSlpSR01iVGxpd0FFWVlxQ0lua0lqUjAyZmd0b2R4djdqZkpudEJaUmVHSmd1ZldWSkVGVWpuQlh6SWY3RTNLb0FnPT0K",
+      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.12.0-setup.exe"
     }
   }
 }
