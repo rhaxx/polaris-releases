@@ -1,11 +1,11 @@
 {
-  "version": "0.13.0",
-  "notes": "New in 0.13.0:\n- Search: Ctrl+Alt+K, type an open app or a Steam game, Enter, and the view flies there. It starts nothing.\n- After a game, a small card says how long you played and how warm the PC got. The last 30 days of games are kept, on this PC only. Settings turns it off; \"Clear history\" deletes them.\n- System and Sky show one big picture; click it for the details.\n- Each widget has a gear: parts on or off, text size, hide.\n- Tidier widgets: even text sizes, and empty ones fold to one line. SHORTCUTS and WIDGETS moved under MORE.\n\nOlder changes: Settings, \"What's new\".",
-  "pub_date": "2026-12-27T05:35:29.682Z",
+  "version": "0.14.0",
+  "notes": "New in 0.14.0:\n- Steam and the PC are small worlds. Click one and the view flies in; click empty space or zoom out to go back. This takes the place of the double-click.\n- Steam: your games are planets around a sun, with the covers Steam already keeps on your PC. Nothing is downloaded. Click a game for its hours.\n- PC: a ring for each drive and your busiest programs around them. Click a drive to see what fills it.\n- Disk map: once you have made one, it is refreshed every day, not during a game. If you already had a map, press \"Map again\" once to turn that on. Deleting the map ends it.\n\nOlder changes: Settings, \"What's new\".",
+  "pub_date": "2026-12-27T08:13:11.149Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdU02bFJIYzhORmN3MG9DWG1XV016RU1FZ2pyWnpROGxpUHl2Z3VKNGhBcXRSME9XNVJFU2FjMUV4MENyL0RrS1ArdCtlMlIwN3YweVZPdVZoS1RtR1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ5NjA0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4xMy4wClNmdDBnbGtKU1UrbHF0TVQ1bWlVVllSaERUQjVNQUx1aTRzT2lQUk5NQW8wZGpQK0VEb3FJR0ZVamJsV0NrcTEvVjdCRUN6bFdBcUwwYzVMamN2L0N3PT0K",
-      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.13.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdUhiRkY1NC8yVzFSY3NXM1VFRDhWZ2dWeVZaSHZ5bEc3UUtPQ2JPdjhtZm5za2RZc0dYWCtvVnFpYi81WkQ3cHBvaWVpOHNENWZ2NWpXSWt3M0VQZkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU5MDQyCWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4xNC4wCmJHbko4VzVyWXdUNExvMHhHTklpbWp0eEV0cWxSMXdqTDBuRTExQnVDYVB2VkdUd0VwRE1kN0d6UUwwblZrdGNmR1BKcmFwUG5RRnRFV0lXaTNGTEJnPT0K",
+      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.14.0-setup.exe"
     }
   }
 }
