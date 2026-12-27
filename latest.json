@@ -1,11 +1,11 @@
 {
-  "version": "0.12.0",
-  "notes": "New in 0.12.0:\n- Widgets no longer overlap: drop one anywhere and the others make room. They also step aside for a node's panel.\n- Arranging widgets: each one has a bar to drag, lock, resize, put back or hide it.\n- Clocks: search any city, time zone or offset.\n- Seven Worlds reacts to the mouse, and see-through widgets turn solid under it.\n\nFrom 0.10.0 (never sent out by itself):\n- Rest mode: after five minutes without mouse or keyboard it draws at half speed. On by default; Settings turns it off.\n- Night mode: dimmer and warmer between two hours you choose. Off until you turn it on.\n- Disk map: it lists what grew, and now keeps up to 8 earlier maps of your folder names on this PC. Deleting the map deletes them all.\n- If the picture breaks (a graphics hiccup), it comes back by itself.\n- Fixes: fullscreen detection, laptop graphics cards, the weather clock, settings files.\n\nOlder changes: Settings, \"What's new\".",
-  "pub_date": "2026-12-23T04:50:11.555Z",
+  "version": "0.13.0",
+  "notes": "New in 0.13.0:\n- Search: Ctrl+Alt+K, type an open app or a Steam game, Enter, and the view flies there. It starts nothing.\n- After a game, a small card says how long you played and how warm the PC got. The last 30 days of games are kept, on this PC only. Settings turns it off; \"Clear history\" deletes them.\n- System and Sky show one big picture; click it for the details.\n- Each widget has a gear: parts on or off, text size, hide.\n- Tidier widgets: even text sizes, and empty ones fold to one line. SHORTCUTS and WIDGETS moved under MORE.\n\nOlder changes: Settings, \"What's new\".",
+  "pub_date": "2026-12-27T05:35:29.682Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdUpKSTJRazJNR0JHSkpVbXVuSXJRM1dTR0trY3hhT25IakFyL21qV1RqV0pPU1FZWWcwVlZ1LzlWeTNxNGFtUVU2UGhrTVI0dVd6OU5oblBJNHhWbUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAxMzk0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCjZyWWtBdHFRT2phelJmYkkrQ2ZpSlpSR01iVGxpd0FFWVlxQ0lua0lqUjAyZmd0b2R4djdqZkpudEJaUmVHSmd1ZldWSkVGVWpuQlh6SWY3RTNLb0FnPT0K",
-      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.12.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdU02bFJIYzhORmN3MG9DWG1XV016RU1FZ2pyWnpROGxpUHl2Z3VKNGhBcXRSME9XNVJFU2FjMUV4MENyL0RrS1ArdCtlMlIwN3YweVZPdVZoS1RtR1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ5NjA0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4xMy4wClNmdDBnbGtKU1UrbHF0TVQ1bWlVVllSaERUQjVNQUx1aTRzT2lQUk5NQW8wZGpQK0VEb3FJR0ZVamJsV0NrcTEvVjdCRUN6bFdBcUwwYzVMamN2L0N3PT0K",
+      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.13.0-setup.exe"
     }
   }
 }
