@@ -1,11 +1,11 @@
 {
-  "version": "0.14.1",
-  "notes": "New in 0.14.1:\n- Fix: scrolling out now leaves a focused app, the same way it leaves Steam and the PC.\n\nOlder changes: Settings, \"What's new\".",
-  "pub_date": "2026-12-27T17:54:40.500Z",
+  "version": "0.15.0",
+  "notes": "New in 0.15.0:\n- A tidier look: widgets glide, cards fade over, and Settings and Search match your theme.\n- Widgets stay where you put them. Drop one on another and it goes to the nearest free spot. Ones that overlapped move apart.\n- Cards that open over the view are easier to read.\n- Every button is on the main card again.\n- \"Full visuals\" (Settings, View): light rays and more. Off until you turn it on.\n\nOlder changes: Settings, \"What's new\".",
+  "pub_date": "2026-12-30T05:00:45.062Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdUFpeTRCbkhVK1V0em8rVG8zZFFxZSsydEpEekIveS9wbUYzWFU3Zm5UV0JETEluOS9HQzZTZktxY3pRL1piN3Q4Z1NLMFhoWFZ3Si9wTkJoUHVjRndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkzNzM0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4xNC4xClltMFZGdm41ODlTbTUrN0dONVdqS0RLSi81RytHZm9oQ0ZOWFViSEwzRENGN3FudkorVmRmTEZXdFBrY1l6cmJnTG14Ti9ZVnFjdHdEUHpZc2t6U0FBPT0K",
-      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.14.1-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUem1RRVZSMWpGdU5lY3NSNFJQZW1LYW54RVhZTzFSZ2UvSXJQeEFPTHlKbmpQVVFwMWV5bkdPUUg0R2ZQYVRtc2FtMTJ5MVA1ZENrN3pYUmZONTNvY0g3d043UVVuUncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2NzA0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4xNS4wCitCemlxUHVyU1pqeGE4dS9sbkNXaDRCSEFXekdabGxEQXdVYWJmakFvOFcvT2ZESUdJSWs3a0tsYlM3TlF3bG5vMmFkaGlqNm8yUHdwQUVuNE9XMUFRPT0K",
+      "url": "https://raw.githubusercontent.com/rhaxx/polaris-releases/main/polaris-os-0.15.0-setup.exe"
     }
   }
 }
